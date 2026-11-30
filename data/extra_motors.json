@@ -1,0 +1,38 @@
+{
+ "note": "Motors Dropbear used or considered that are not in the Hyperspawn catalogue. Numbers as the simulator uses them (dropbear-wbc source/dropbear_wbc/robots/hw_motor_specs.py); mass from the CAD or the vendor.",
+ "actuators": [
+  {
+   "id": "myactuator-x8-pro",
+   "brand": "MyActuator",
+   "model": "X8 Pro",
+   "ratedNm": 10,
+   "peakNm": 25,
+   "ratedRpm": 110,
+   "noLoadRpm": 160,
+   "massKg": 0.71,
+   "note": "RMD-X8-Pro V2 1:9: the upper-arm twist and wrist motor, kept in the final build (and the ankle/arm motor on the robot today)"
+  },
+  {
+   "id": "cem-60",
+   "brand": "CEM",
+   "model": "CEM-60",
+   "ratedNm": 60,
+   "peakNm": 75,
+   "ratedRpm": 60,
+   "noLoadRpm": 80,
+   "massKg": 0.93,
+   "note": "the knee and hip-pitch motor on the robot today (Build A)"
+  },
+  {
+   "id": "myactuator-x10-s2",
+   "brand": "MyActuator",
+   "model": "X10-S2",
+   "ratedNm": 50,
+   "peakNm": 100,
+   "ratedRpm": 50,
+   "noLoadRpm": 54,
+   "massKg": 1.7,
+   "note": "the motor the original CAD has at the hips and knees"
+  }
+ ]
+}
