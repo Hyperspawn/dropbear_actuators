@@ -7950,9 +7950,9 @@
    "backdriveNm": 0.34,
    "backlashArcmin": 15,
    "massKg": 1.33,
-   "rotorInertiaKgM2": 0.001023,
+   "rotorInertiaKgM2": 0.00005216,
    "inertiaLabel": "0.001023 Kg.m²",
-   "inertiaRule": "listed value taken as rotor inertia (V4.1 convention unverified; conservative)",
+   "inertiaRule": "listed value taken as rotor x ratio, as for the X10-200 (V4.1 sheets use kg.m2 like the V3 ones); read as rotor it would be 10.2 kg.cm2, ~7x the X8-120's 1.5. Unconfirmed: 0.52 kg.cm2 is low next to the X8-120, so the truth may sit between",
    "curve": {
     "noLoadRpm": 124,
     "fitNoLoadRpm": 124.2,
@@ -8821,9 +8821,9 @@
    "backdriveNm": 1,
    "backlashArcmin": 15,
    "massKg": 1.64,
-   "rotorInertiaKgM2": 0.003387,
+   "rotorInertiaKgM2": 0.00016935,
    "inertiaLabel": "0.003387 Kg.m²",
-   "inertiaRule": "listed value taken as rotor inertia (V4.1 convention unverified; conservative)",
+   "inertiaRule": "listed value taken as rotor x ratio (V3 convention: MyActuator's catalog X10-40 39.7 and X10-100 198.6 kg.cm2 both give a 5.67 kg.cm2 rotor that way); read as rotor it would be 33.9 kg.cm2, more than the 3.5 kg X15-450's 31.6, which a 1.64 kg motor can't have. Unconfirmed until a spin-down test; the rotor may be up to ~5.7 kg.cm2 (X10 V3)",
    "curve": {
     "noLoadRpm": 74,
     "fitNoLoadRpm": 74.03,
